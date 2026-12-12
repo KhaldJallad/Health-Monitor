@@ -198,3 +198,8 @@ Unit tests do not require a running MySQL server, but the dependencies must be i
 ## Author
 
 **Khaled Jallad** — Software Developer | Database Administration & Python Automation
+
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.

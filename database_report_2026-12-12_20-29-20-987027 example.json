@@ -1,0 +1,189 @@
+{
+    "title": "Database Health",
+    "datetime": "2026-12-12 20:29:20",
+    "server_info": {
+        "hostname": "Khaled_laptop",
+        "max_connections": 151,
+        "port": 3306,
+        "version": "8.4.13",
+        "aborted_connects": 0,
+        "connections": 20,
+        "max_used_connections": 1,
+        "threads_connected": 1,
+        "threads_running": 2,
+        "uptime": 18268
+    },
+    "database_size_info": [
+        {
+            "database_name": "performance_project",
+            "total_tables": 4,
+            "estimated_total_rows": 310837.0,
+            "data_size_mb": 14.64,
+            "index_size_mb": 14.06,
+            "total_size_mb": 28.7
+        },
+        {
+            "database_name": "sakila",
+            "total_tables": 16,
+            "estimated_total_rows": 47001.0,
+            "data_size_mb": 4.17,
+            "index_size_mb": 2.28,
+            "total_size_mb": 6.45
+        },
+        {
+            "database_name": "world",
+            "total_tables": 3,
+            "estimated_total_rows": 5258.0,
+            "data_size_mb": 0.59,
+            "index_size_mb": 0.17,
+            "total_size_mb": 0.77
+        },
+        {
+            "database_name": "backup_project",
+            "total_tables": 3,
+            "estimated_total_rows": 33.0,
+            "data_size_mb": 0.05,
+            "index_size_mb": 0.03,
+            "total_size_mb": 0.08
+        },
+        {
+            "database_name": "backup_project_text",
+            "total_tables": 3,
+            "estimated_total_rows": 33.0,
+            "data_size_mb": 0.05,
+            "index_size_mb": 0.03,
+            "total_size_mb": 0.08
+        }
+    ],
+    "largest_tables": [
+        {
+            "database_name": "performance_project",
+            "table_name": "order_items",
+            "ENGINE": "InnoDB",
+            "estimated_rows": 199680,
+            "data_size_mb": 8.52,
+            "index_size_mb": 11.03,
+            "total_size_mb": 19.55
+        },
+        {
+            "database_name": "performance_project",
+            "table_name": "orders",
+            "ENGINE": "InnoDB",
+            "estimated_rows": 100076,
+            "data_size_mb": 4.52,
+            "index_size_mb": 2.52,
+            "total_size_mb": 7.03
+        },
+        {
+            "database_name": "sakila",
+            "table_name": "rental",
+            "ENGINE": "InnoDB",
+            "estimated_rows": 16421,
+            "data_size_mb": 1.52,
+            "index_size_mb": 1.14,
+            "total_size_mb": 2.66
+        },
+        {
+            "database_name": "sakila",
+            "table_name": "payment",
+            "ENGINE": "InnoDB",
+            "estimated_rows": 15400,
+            "data_size_mb": 1.52,
+            "index_size_mb": 0.61,
+            "total_size_mb": 2.13
+        },
+        {
+            "database_name": "performance_project",
+            "table_name": "customers",
+            "ENGINE": "InnoDB",
+            "estimated_rows": 10081,
+            "data_size_mb": 1.52,
+            "index_size_mb": 0.52,
+            "total_size_mb": 2.03
+        },
+        {
+            "database_name": "world",
+            "table_name": "city",
+            "ENGINE": "InnoDB",
+            "estimated_rows": 4035,
+            "data_size_mb": 0.39,
+            "index_size_mb": 0.11,
+            "total_size_mb": 0.5
+        },
+        {
+            "database_name": "sakila",
+            "table_name": "inventory",
+            "ENGINE": "InnoDB",
+            "estimated_rows": 4581,
+            "data_size_mb": 0.17,
+            "index_size_mb": 0.19,
+            "total_size_mb": 0.36
+        },
+        {
+            "database_name": "sakila",
+            "table_name": "film",
+            "ENGINE": "InnoDB",
+            "estimated_rows": 1000,
+            "data_size_mb": 0.19,
+            "index_size_mb": 0.08,
+            "total_size_mb": 0.27
+        },
+        {
+            "database_name": "sakila",
+            "table_name": "film_actor",
+            "ENGINE": "InnoDB",
+            "estimated_rows": 5462,
+            "data_size_mb": 0.19,
+            "index_size_mb": 0.08,
+            "total_size_mb": 0.27
+        },
+        {
+            "database_name": "sakila",
+            "table_name": "film_text",
+            "ENGINE": "InnoDB",
+            "estimated_rows": 1000,
+            "data_size_mb": 0.17,
+            "index_size_mb": 0.02,
+            "total_size_mb": 0.19
+        }
+    ],
+    "active_process": [
+        {
+            "process_id": 5,
+            "user": "event_scheduler",
+            "host": "localhost",
+            "database_name": null,
+            "command": "Daemon",
+            "time_seconds": 18264,
+            "state": "Waiting on empty queue",
+            "query": null
+        },
+        {
+            "process_id": 20,
+            "user": "root",
+            "host": "localhost:62436",
+            "database_name": "performance_project",
+            "command": "Query",
+            "time_seconds": 0,
+            "state": "executing",
+            "query": "SELECT\n                ID AS 'process_id',\n                USER AS 'user',\n                HOST AS 'host',\n                DB AS 'database_name',\n                COMMAND AS 'command',\n                TIME AS 'time_seconds',\n                STATE AS 'state',\n                INFO AS 'query'\n                FROM  information_schema.PROCESSLIST\n                WHERE COMMAND NOT LIKE'%Sleep%'\n                ORDER BY TIME DESC"
+        }
+    ],
+    "slow_query_info": {
+        "questions": 141,
+        "slow_queries": 0,
+        "log_output": "FILE",
+        "log_queries_not_using_indexes": "OFF",
+        "long_query_time": 10.0,
+        "slow_query_log": "ON",
+        "slow_query_log_file": "KHALED_LAPTOP-slow.log",
+        "slow_query_percentage": 0.0
+    },
+    "health_check": {
+        "overall_status": "HEALTHY",
+        "total_alerts": 0,
+        "critical_count": 0,
+        "warning_count": 0,
+        "alerts": []
+    }
+}
