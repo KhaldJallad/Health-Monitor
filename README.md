@@ -203,3 +203,9 @@ Unit tests do not require a running MySQL server, but the dependencies must be i
 
 This project is licensed under the MIT License.
 See the [LICENSE](LICENSE) file for details.
+
+## Sample Report
+
+View an example of the generated MySQL health report:
+
+[Sample JSON Report](examples/sample_report.json)
